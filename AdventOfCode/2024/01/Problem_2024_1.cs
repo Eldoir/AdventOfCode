@@ -25,8 +25,8 @@ namespace AdventOfCode
                     dico2.Add(value2, 0);
                 dico2[value2]++;
             }
-            list1 = list1.Sort();
-            list2 = list2.Sort();
+            list1.Sort();
+            list2.Sort();
             Console.WriteLine($"First star: " + list1.Select((a, i) => Math.Abs(a - list2[i])).Sum());
             Console.WriteLine($"Second star: " + list1.Select((a, i) => a * (dico2.ContainsKey(a) ? dico2[a] : 0)).Sum());
         }
