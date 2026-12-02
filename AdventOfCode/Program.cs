@@ -8,7 +8,7 @@ namespace AdventOfCode
     {
         static void Main()
         {
-            Problem_2026_1 prob = new();
+            Problem_2026_2 prob = new();
 
             #region Config
             /// <summary>

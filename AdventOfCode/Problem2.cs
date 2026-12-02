@@ -42,6 +42,7 @@ namespace AdventOfCode
 
         private string ThisFolderPath => Path.Join("..", "..", "..", Meta.Year.ToString(), Meta.Number.ToString().PadLeft(2, '0'));
         private const string PuzzleFileName = "puzzle.txt";
+        private const string InputFileName = "input.txt";
 
         public void InitPuzzle()
         {
